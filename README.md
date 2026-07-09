@@ -1,4 +1,4 @@
-Ethereum Legacy Consensus Tests
+Sila Legacy Consensus Tests
 =====
 
-Legacy tests for all clients to test against. Test execution tool: https://github.com/ethereum/retesteth
+Legacy tests for all clients to test against. Test execution tool: https://github.com/sila/retestsil
